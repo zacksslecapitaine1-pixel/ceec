@@ -1,73 +1,45 @@
-# Welcome to your Lovable project
+# CEEC Jérusalem's Blessing — Site de l'église
 
-## Project info
+Site web de l'église **CEEC Jérusalem's Blessing** (Église de Foi, d'Amour et d'Espérance) : présentation, services, prise de rendez-vous, veille, taxi et Lilia Fondation.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**Démo :** https://zacksslecapitaine1-pixel.github.io/ceec/
 
-## How can I edit this code?
+## Pages
 
-There are several ways of editing your application.
+Accueil · Services · Rendez-vous · Veille · Taxi · Lilia Fondation · Contact
 
-**Use Lovable**
+## Stack technique
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui · React Router
 
-Changes made via Lovable will be committed automatically to this repo.
+## Architecture
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+ceec/
+├── src/
+│   ├── page/          Index, Services, RendezVous, Veille, Taxi, LiliaFondation, Contact, NotFound
+│   ├── composants/    Navbar, Footer et composants du site
+│   ├── components/ui/ composants shadcn/ui
+│   ├── hooks/ lib/ assets/
+│   └── App.tsx        routes
+├── public/
+├── index.html
+├── vite.config.ts
+└── .github/workflows/ déploiement GitHub Pages
 ```
 
-**Edit a file directly in GitHub**
+## Installation
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+npm install
+npm run dev      # développement
+npm run build    # production
+```
 
-**Use GitHub Codespaces**
+## Déploiement
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Le workflow GitHub Actions construit le site et le publie sur GitHub Pages à chaque push sur `master`.
 
-## What technologies are used for this project?
+## Auteur
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Créé par **Zackss (Oumate Razakou)** — [Dev.zak](https://dev-zak.netlify.app), développeur Full Stack & automatisation IA à Lomé, Togo.
